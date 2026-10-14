@@ -1,16 +1,21 @@
-## Hi there 👋
+# Carlos Ortega
 
-<!--
-**Carlos-Ortega-0/Carlos-Ortega-0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Biomedical engineering student at Florida State University.
 
-Here are some ideas to get you started:
+I design medical devices in Fusion 360 that solve real clinical problems. Every repo here has the full CAD (F3D, STEP, STL), renders, and a write-up covering the problem, the design, and what is left to test.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it is | Status |
+|---|---|---|
+| [Frozen Elephant Trunk Graft](https://github.com/Carlos-Ortega-0/frozen-elephant-trunk) | Full assembly of a hybrid graft for aortic arch replacement: branched arch, sewing collar, stented trunk, nitinol Z-stents | CAD complete |
+| [Universal Grip Cuff](https://github.com/Carlos-Ortega-0/universal-grip-cuff) | 3D-printable hand cuff with swappable tool adapters for people who cannot close their grip. About $1.60 in filament. | CAD complete, fit check passed |
+| Kids Sized Prosthesis | Modular pediatric prosthetic hand. Swap the hand and socket as the child grows; the adapter stays. | In development |
+
+## Tools
+
+Fusion 360 · Python · 3D printing (FDM and resin) · Mesh analysis (trimesh)
+
+## Note
+
+These are research and educational projects. None of them is a certified medical device.
