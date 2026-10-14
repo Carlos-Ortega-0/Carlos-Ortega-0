@@ -2,7 +2,7 @@
 
 Biomedical engineering student at Florida State University.
 
-I design medical devices in Fusion 360 aimed at real clinical problems. Every repo here has the full CAD (F3D, STEP, STL), renders, and a write-up covering the problem, the design, and what is left to test.
+I design medical devices in Fusion 360 for real clinical problems. Every repo has the full CAD in F3D, STEP and STL, plus renders. The write-up explains the problem, the design, and what still needs testing.
 
 ## Projects
 
