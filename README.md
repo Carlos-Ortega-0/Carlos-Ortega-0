@@ -2,7 +2,7 @@
 
 Biomedical engineering student at Florida State University.
 
-I design medical devices in Fusion 360 that solve real clinical problems. Every repo here has the full CAD (F3D, STEP, STL), renders, and a write-up covering the problem, the design, and what is left to test.
+I design medical devices in Fusion 360 aimed at real clinical problems. Every repo here has the full CAD (F3D, STEP, STL), renders, and a write-up covering the problem, the design, and what is left to test.
 
 ## Projects
 
@@ -14,7 +14,7 @@ I design medical devices in Fusion 360 that solve real clinical problems. Every 
 
 ## Tools
 
-Fusion 360 · Python · 3D printing (FDM and resin) · Mesh analysis (trimesh)
+Fusion 360 · Python · Design for 3D printing · Mesh analysis (trimesh)
 
 ## Note
 
