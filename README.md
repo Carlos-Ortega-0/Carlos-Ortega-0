@@ -11,7 +11,7 @@ I design medical devices in Fusion 360 for real clinical problems. Every repo ha
 | Project | What it is | Status |
 |---|---|---|
 | [Frozen Elephant Trunk Graft](https://github.com/Carlos-Ortega-0/frozen-elephant-trunk) | Full assembly of a hybrid graft for aortic arch replacement: branched arch, sewing collar, stented trunk, nitinol Z-stents | CAD complete |
-| [Universal Grip Cuff](https://github.com/Carlos-Ortega-0/universal-grip-cuff) | 3D-printable hand cuff with swappable tool adapters for people who cannot close their grip. About $1.60 in filament. | CAD complete, fit check passed |
+| [Universal Grip Cuff](https://github.com/Carlos-Ortega-0/universal-grip-cuff) | 3D-printable hand cuff with swappable tool adapters for people who cannot close their grip. About $1.60 in filament. | CAD complete, not printed yet |
 | Kids Sized Prosthesis | Modular pediatric prosthetic hand. Swap the hand and socket as the child grows; the adapter stays. | In development |
 | Ventilated Wrist Cast | 3D-printable ventilated wrist cast in sizes S, M and L, right and left. | CAD complete |
 
